@@ -1,0 +1,281 @@
+/* style.css - Clean Cyber Security Dark Theme for Password Strength Checker */
+
+:root {
+  --bg-main: #0f172a;
+  --bg-card: #1e293b;
+  --bg-input: #0b1220;
+  --border-color: #334155;
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent-blue: #38bdf8;
+  --color-ready: #64748b;
+  --color-weak: #ef4444;
+  --color-moderate: #f59e0b;
+  --color-strong: #3b82f6;
+  --color-exceptional: #10b981;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 28px 16px;
+}
+
+.page-wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* Hero / Entry Header */
+.hero-card {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+.badge-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-blue);
+  background-color: rgba(56, 189, 248, 0.12);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.hero-card h1 {
+  font-size: 1.85rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+  margin-bottom: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: opacity 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-blue);
+  color: #0b1220;
+}
+
+.btn-secondary {
+  background-color: #334155;
+  color: var(--text-primary);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  opacity: 0.9;
+}
+
+/* Cards */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+}
+
+.card-title {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Input Row */
+.input-row {
+  display: flex;
+  gap: 8px;
+}
+
+#password-input {
+  flex: 1;
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 1rem;
+  outline: none;
+}
+
+#password-input:focus {
+  border-color: var(--accent-blue);
+}
+
+.btn-control {
+  background-color: #334155;
+  color: var(--text-primary);
+  border: none;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-control:hover {
+  background-color: #475569;
+}
+
+.btn-muted {
+  background-color: #475569;
+}
+
+/* Strength Meter */
+.meter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.meter-header .card-title {
+  margin-bottom: 0;
+}
+
+.rating-badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: var(--text-primary);
+}
+
+.rating-ready { background-color: var(--color-ready); }
+.rating-weak { background-color: var(--color-weak); }
+.rating-moderate { background-color: var(--color-moderate); color: #0b1220; }
+.rating-strong { background-color: var(--color-strong); }
+.rating-exceptional { background-color: var(--color-exceptional); color: #0b1220; }
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background-color: var(--bg-input);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background-color: var(--color-ready);
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.metrics-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.entropy-value {
+  color: var(--accent-blue);
+  font-weight: 700;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px 16px;
+}
+
+.check-item {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.check-pass {
+  color: #34d399;
+}
+
+.check-fail {
+  color: #f87171;
+}
+
+/* Suggestions */
+.suggestions-list {
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.suggestions-list li {
+  margin-bottom: 5px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 14px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.footer-links {
+  margin-top: 6px;
+}
+
+.footer a {
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .input-row {
+    flex-wrap: wrap;
+  }
+
+  #password-input {
+    width: 100%;
+  }
+
+  .btn-control {
+    flex: 1;
+    padding: 10px;
+  }
+}

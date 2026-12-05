@@ -1,0 +1,9 @@
+# No external third-party packages are required!
+# This project uses only Python's built-in standard library:
+# - tkinter  (Graphical User Interface)
+# - math     (Entropy calculation using log2)
+# - os       (Safe local file path handling)
+# - getpass  (Hidden terminal password input in CLI mode)
+# - unittest (Automated unit testing)
+#
+# Minimum recommended Python version: 3.8+
